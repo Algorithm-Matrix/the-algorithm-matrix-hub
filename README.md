@@ -6,7 +6,7 @@ the-algorithm-matrix-hub/
 ├── .gitignore               # Tells GitHub to ignore IDE junk files (like .idea/ or __pycache__/)
 ├── README.md                # The gorgeous front page of your repository
 │
-├── 01-Big-O-Notation/       # Folder for Video #1
+├── 01-Big-O-Notation/       i am the king of the 
 │   ├── StarterCode.java
 │   └── FinalSolution.java
 │
